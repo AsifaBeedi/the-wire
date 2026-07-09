@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"c:/all projects/thewire/venv/Scripts/python.exe\" -m pip list)"
+    ]
+  }
+}
